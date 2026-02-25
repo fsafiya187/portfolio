@@ -34,7 +34,8 @@ It is built using **HTML, CSS, and JavaScript** with smooth animations and a cle
 
 ## 🚀 Live Demo
 
-👉 Live Website: Coming Soon
+👉 Live Website: https://fsafiya187.github.io/portfolio/
+
 
 ---
 
